@@ -92,7 +92,7 @@ let [primero, segundo] = catalogo;
 console.log("El titulo de la primer pelicula extraída es: ",primero.titulo, "\nEl titulo de la segunda pelicula extraída es: ",segundo.titulo);
 
 
-console.log("========== PARTE E: Complementaria ==========");
+console.log("========== PARTE E: Extra/Complementaria ==========");
 
 let { titulo: tituloPelicula} = catalogo[0];
 
