@@ -90,3 +90,22 @@ console.log("El nombre extraído es: ",nombre, "y la ciudad extraida es: ",ciuda
 let [primero, segundo] = catalogo;
 
 console.log("El titulo de la primer pelicula extraída es: ",primero.titulo, "\nEl titulo de la segunda pelicula extraída es: ",segundo.titulo);
+
+// ==== PARTE E: Complementaria ====
+
+let { titulo: tituloPelicula} = catalogo[0];
+
+console.log("El titulo extraído es: ",tituloPelicula);
+
+let {lateralidad = "Diestro"} = usuario;
+
+console.log("La propiedad inexistente es lateralidad, la cual es: ",lateralidad);
+
+let juego1 = "Expedition 33";
+let juego2 = "Persona 5: Royal"
+
+console.log("El juego 1 es: ",juego1," y el juego 2 es: ",juego2);
+
+[juego1,juego2] = [juego2,juego1]
+
+console.log("El juego 1 es: ",juego1," y el juego 2 es: ",juego2);
