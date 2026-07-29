@@ -1,4 +1,4 @@
-// ==== PARTE A: Array ====
+console.log("========== PARTE A: Array ==========");
 
 let categorias = ["gacha","moba","aventura","shooter", "j-rpg"];
 
@@ -16,7 +16,7 @@ console.log ("Array completo con el pop anterior: ", categorias);
 console.log ("Categoria quitada: ",categoriaquitada);
 
 
-// ==== PARTE B: Objeto ====
+console.log("========== PARTE B: Objeto ==========");
 
 let usuario = {
     nombre: "Ivo Recalde",
@@ -38,7 +38,7 @@ console.log("Hola, mi nombre es:",usuario.nombre, ", tengo ",usuario.edad, "año
 console.log("Objeto completo: ", usuario);
 
 
-// ==== PARTE C: Array de objetos ====
+console.log("========== PARTE C: Array de objetos ==========");
 
 let catalogo=[
     {titulo: "21 Jump Street", categoria: "Comedia", puntaje:10, visto:true},
@@ -67,7 +67,7 @@ catalogo.push({ titulo: "Son como niños", categoria: "Comedia", puntaje: 10, vi
 console.log("Habiendo agregado un elemento más, la nueva cantidad total de elementos es de:",catalogo.length);
 
 
-// ==== PARTE D: Destructuring ====
+console.log("========== PARTE D: Destructuring ==========");
 
 let {titulo, categoria, puntaje, visto} = catalogo[0];
 
@@ -91,7 +91,8 @@ let [primero, segundo] = catalogo;
 
 console.log("El titulo de la primer pelicula extraída es: ",primero.titulo, "\nEl titulo de la segunda pelicula extraída es: ",segundo.titulo);
 
-// ==== PARTE E: Complementaria ====
+
+console.log("========== PARTE E: Complementaria ==========");
 
 let { titulo: tituloPelicula} = catalogo[0];
 
